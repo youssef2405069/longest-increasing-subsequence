@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="algo/algo.vcxproj" Id="fd5a513a-631b-4403-800d-620e7375d6c4" />
+</Solution>
